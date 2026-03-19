@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: var(--background);
+  --primary: oklch(0.985 0 0);
+  --secondary: oklch(0.439 0 0);
+  --border: oklch(0.269 0 0);
+  --muted: oklch(0 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --color-1: oklch(86.655% 0.29397 142.6);
+  --color-2: oklch(62.793% 0.25768 29.223);
+}
